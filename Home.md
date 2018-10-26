@@ -1,6 +1,6 @@
 Welcome to the QR-Alarm-Clock wiki, ya wanks!
 
-# GLOSSARY
+# **GLOSSARY**
 
 ## Project Specific Stuff
 * MainAlarms: the homepage where all the user's alarms are shown
