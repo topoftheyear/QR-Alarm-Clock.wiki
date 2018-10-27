@@ -5,17 +5,22 @@ Welcome to the QR-Alarm-Clock wiki, ya wanks!
 ## Project Specific Stuff
 ### Activities
 * MainAlarmsActivity: Where all the alarms get displayed. This is the homepage.
-     The Java file is named MainAlarmsActivity, the .xml file is named activity_main_alarms.
+     Java: MainAlarmsActivity (where code goes)
+     .xml: activity_main_alarms. (where layout stuff goes)
 * AlarmSettingsActivity: Where alarm's settings are set.
 
 ### Views? (kinda like Activity, but smaller. Like an object or a module or smth)
-* view_alarm
+* view_alarm: Layout stuff for single alarm. This gets used by RecyclerView to make multiple alarms.
 
-* MainAlarms: the homepage where all the user's alarms are shown
-* AlarmSettings: the page where an alarm's settings are set.
-* Card: the rectangle bit with the time and the toggle switch. These are contained on the homepage MainAlarms.
+### Other Java Stuff
+* Alarm: just a simple Alarm object
+* AlarmAdapter: used in RecyclerView. I don't really get it; Sam Stutsman helped me with it. [Here's the official docs for it](https://developer.android.com/guide/topics/ui/layout/recyclerview?fbclid=IwAR2miUkmGG_nFbqbdpHy7BRu9iLKJs5CAP4YlGvbv8uiNV4aMCQ6OfiktAI#java)
+
+### Terms for stuff 
+* Cards: what I'm calling the alarms on the main screen. These are made using CardView, so I'm calling em cards.
 
 ## Android Stuff
 * Activity: A full page. MainAlarms and AlarmSettings are Activities.
 * Fragment: We don't use these yet. Basically small Activities. You can have multiple Fragments in one Activity to serve multiple different parts of a UI. We probably won't have to use these, so if you see em, probably safe to ignore em.
 * Gradle: thing wot keeps track of all the libraries and such you have installed. If Android Studio is yelling at you, it's probably cuz you're missing a Gradle library.
+* RecyclerView: What I'm using to automatically display multiple alarms. 
