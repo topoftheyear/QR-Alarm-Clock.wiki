@@ -6,6 +6,7 @@ Welcome to the QR-Alarm-Clock wiki, ya wanks!
 ### Activities
 * **MainAlarmsActivity**: Where all the alarms get displayed. This is the homepage.
 * **AlarmSettingsActivity**: Where alarm's settings are set.
+* Each activity has a Java file with the names above, and an .xml file in underscore case.
 
 ### Views? (kinda like Activity, but smaller. Like an object or a module or smth)
 * **view_alarm**: Layout stuff for single alarm. This gets used by RecyclerView to make multiple alarms.
